@@ -6,7 +6,7 @@ const createSongValidation = Joi.object({
   genre: Joi.string().required(),
   performer: Joi.string().required(),
   duration: Joi.number().positive().required(),
-  albumId: Joi.string().required(),
+  albumId: Joi.string(),
 });
 
 module.exports = { createSongValidation };
