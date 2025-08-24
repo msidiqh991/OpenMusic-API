@@ -1,8 +1,7 @@
-exports.shorthands = undefined;
-
 exports.up = (pgm) => {
   pgm.createTable('songs', {
     id: {
+      constraints: 'unique',
       type: 'varchar(50)',
       primaryKey: true,
     },
